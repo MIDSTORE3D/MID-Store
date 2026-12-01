@@ -10,6 +10,21 @@
   ],
   "products": [
     {
+      "id": "mid-78e10925-6a31-4ce6-9328-d0426c4057cd",
+      "name": "Suporte para Controle",
+      "description": "Eleve o nível do seu setup gamer com este suporte decorativo e funcional para comando. Uma peça cheia de personalidade que combina uma base orgânica em formato de tentáculo com um emblema icónico em preto e branco, mantendo o seu comando sempre seguro, organizado e em destaque.",
+      "price": 52,
+      "category": "Coleções",
+      "variants": [],
+      "images": [
+        "images/products/mid-78e10925-6a31-4ce6-9328-d0426c4057cd-5954783e.webp",
+        "images/products/mid-78e10925-6a31-4ce6-9328-d0426c4057cd-b897e9b0.webp",
+        "images/products/mid-78e10925-6a31-4ce6-9328-d0426c4057cd-ed347e10.webp",
+        "images/products/mid-78e10925-6a31-4ce6-9328-d0426c4057cd-cef2327f.webp",
+        "images/products/mid-78e10925-6a31-4ce6-9328-d0426c4057cd-87e4ed20.webp"
+      ]
+    },
+    {
       "id": "mid-b56cfa6e-e4aa-4e66-8d85-32ef2744f47d",
       "name": "Kit Porta Velas Pão de Gengibre",
       "description": "Ilumine a sua decoração natalícia com este adorável par de porta-velas inspirados nos clássicos biscoitos de gengibre. Com um design encantador e acabamento detalhado que imita glacé branco e laços vermelhos, estas peças criam um ambiente acolhedor, quente e festivo em qualquer canto da casa.",
