@@ -10,6 +10,18 @@
   ],
   "products": [
     {
+      "id": "mid-2d16ba58-3ccd-4b1a-9674-bfa4621bf506",
+      "name": "Porta Talheres Canelado",
+      "description": "Mantenha os seus talheres sempre organizados, acessíveis e com muito estilo com este porta-talheres oval com acabamento canelado. Uma peça funcional e elegante que alia praticidade no dia a dia a um visual sofisticado para cozinhas, salas de jantar ou áreas de refeição.  ",
+      "price": 67,
+      "category": "Cozinha",
+      "variants": [],
+      "images": [
+        "images/products/mid-2d16ba58-3ccd-4b1a-9674-bfa4621bf506-3e239da8.webp",
+        "images/products/mid-2d16ba58-3ccd-4b1a-9674-bfa4621bf506-12782830.webp"
+      ]
+    },
+    {
       "id": "mid-e4c15f4d-7d04-4905-83db-72d6c2828337",
       "name": "Porta Copos Planta",
       "description": "Traga a frescura e a elegância da natureza para o seu espaço com este conjunto decorativo inspirado na folha de costela-de-adão. Uma proposta versátil e charmosa que junta uma planta decorativa em vaso texturizado a bases para copos em formato de folha, unindo estética botânica e utilidade no dia a dia.",
