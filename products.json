@@ -10,6 +10,19 @@
   ],
   "products": [
     {
+      "id": "mid-39483f54-80ca-4097-92cb-4c84984380fb",
+      "name": "Organizador de Talheres Moderno",
+      "description": "O organizador apresenta 3 compartimentos separados, então colheres, facas e garfos cada um tem o seu próprio lugar. Os recortes na parte da frente deixam imediatamente claro o que pertence aonde, enquanto a superfície com textura áspera dá a todo o design um visual mais premium e moderno",
+      "price": 30,
+      "category": "Cozinha",
+      "variants": [],
+      "images": [
+        "images/products/mid-39483f54-80ca-4097-92cb-4c84984380fb-e6d139d0.webp",
+        "images/products/mid-39483f54-80ca-4097-92cb-4c84984380fb-a22fd9a8.webp",
+        "images/products/mid-39483f54-80ca-4097-92cb-4c84984380fb-e10bac8b.webp"
+      ]
+    },
+    {
       "id": "mid-2d16ba58-3ccd-4b1a-9674-bfa4621bf506",
       "name": "Porta Talheres Canelado",
       "description": "Mantenha os seus talheres sempre organizados, acessíveis e com muito estilo com este porta-talheres oval com acabamento canelado. Uma peça funcional e elegante que alia praticidade no dia a dia a um visual sofisticado para cozinhas, salas de jantar ou áreas de refeição.  ",
